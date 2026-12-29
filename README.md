@@ -2,7 +2,8 @@
 
 An interactive **Microsoft Excel dashboard** for exploring employee attrition and workforce information. This project brings together data preparation, PivotTables, Excel formulas, charts, slicers, and a date timeline in one workbook.
 
-![Employee Attrition Dashboard](assets/dashboard-screenshot.jpg)
+<img width="526" height="277" alt="DASHBOARD1" src="https://github.com/user-attachments/assets/97b78ecf-1af3-4859-ada2-6dba4f586d2d" />
+
 
 > 🖼️ **Dashboard preview:** The screenshot above shows the project dashboard, including KPI cards, five charts, slicers, and the Joining Date timeline. Some values shown reflect the filters selected when the screenshot was captured.
 
